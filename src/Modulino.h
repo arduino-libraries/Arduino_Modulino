@@ -367,9 +367,9 @@ public:
     on(len_ms, false, power);
   }
   void off() {
-    uint8_t buf[8];
-    memset(&buf[0], 0, 8);
-    write(buf, 8);
+    uint8_t buf[12];
+    memset(&buf[0], 0, 12);
+    write(buf, 12);
   }
   virtual uint8_t discover() {
     for (unsigned int i = 0; i < sizeof(match)/sizeof(match[0]); i++) {
